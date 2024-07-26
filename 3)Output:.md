@@ -1,4 +1,4 @@
-/Enter the number of test cases4
+Enter the number of test cases4
 
 Enter the number of stones in the first heap3
 
