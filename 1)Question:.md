@@ -1,5 +1,5 @@
 # Question:
-### Alice is playing with some stones.
+Alice is playing with some stones.
 
 Now there are three numbered heaps of stones. The first of them contains a stones, the second of them contains b stones and the third of them contains c stones.
 
