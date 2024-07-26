@@ -1,24 +1,33 @@
-## Enter the number of test cases4
+/Enter the number of test cases4
+
 Enter the number of stones in the first heap3
+
 Enter the number of stones in the second heap4
+
 Enter the number of stones in the third heap5
 
 9
 
 Enter the number of stones in the first heap1
+
 Enter the number of stones in the second heap0
+
 Enter the number of stones in the third heap5
 
 0
 
 Enter the number of stones in the first heap5
+
 Enter the number of stones in the second heap3
+
 Enter the number of stones in the third heap2
 
 6
 
 Enter the number of stones in the first heap2
+
 Enter the number of stones in the second heap3
+
 Enter the number of stones in the third heap5
 
 6
